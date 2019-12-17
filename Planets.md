@@ -5,6 +5,7 @@ In any civilization building game there is a construct that serves as a base for
 
 Related topics:
 
+[Home](https://github.com/bpleshek/Space-Empires/wiki)
 Population
 Facilities
 Orbital Structures

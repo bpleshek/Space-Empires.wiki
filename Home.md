@@ -2,7 +2,7 @@ One of my favorite 4X games was Space Empires 5.  I would like to remake this ga
 
 Please select a topic:
 
-Planets
+[Planets](https://github.com/bpleshek/Space-Empires/wiki/Planets)
 Systems
 Economy
 Ships
